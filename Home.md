@@ -7,7 +7,7 @@ Welcome to the bts-ce-lite wiki!
  DATABASE_URL=postgres://bodastage:password@localhost:5432/boda yarn run migrate up -m db/migrations
 
 # Downgrade. N is the number of steps down from HEAD
- DATABASE_URL=postgres://bodastage:password@localhost:5432/boda yarn run migrate up -m db/migrations N
+ DATABASE_URL=postgres://bodastage:password@localhost:5432/boda yarn run migrate down -m db/migrations N
 
 # Create migrations 
 DATABASE_URL=postgres://bodastage:password@localhost:5432/boda yarn run migrate create -m db/migrations/ some migration
